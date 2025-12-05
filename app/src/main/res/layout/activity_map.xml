@@ -35,7 +35,8 @@
             android:textColor="#000000"
             android:background="@drawable/card_bg"
             android:padding="8dp"
-            android:layout_marginEnd="8dp" />
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtonStyle,HardcodedText" />
 
         <!-- Карточка 2 -->
         <Button
@@ -48,7 +49,8 @@
             android:textColor="#000000"
             android:background="@drawable/card_bg"
             android:padding="8dp"
-            android:layout_marginEnd="8dp" />
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtonStyle,HardcodedText" />
 
         <!-- Карточка 3 -->
         <Button
@@ -61,7 +63,8 @@
             android:textColor="#000000"
             android:background="@drawable/card_bg"
             android:padding="8dp"
-            android:layout_marginEnd="8dp" />
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtonStyle,HardcodedText" />
 
         <!-- Карточка 4 -->
         <Button
@@ -74,7 +77,8 @@
             android:textColor="#000000"
             android:background="@drawable/card_bg"
             android:padding="8dp"
-            android:layout_marginEnd="8dp" />
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtonStyle,HardcodedText" />
 
         <!-- Карточка 5 -->
         <Button
@@ -87,7 +91,8 @@
             android:textColor="#000000"
             android:background="@drawable/card_bg"
             android:padding="8dp"
-            android:layout_marginEnd="8dp" />
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtonStyle,HardcodedText" />
 
         <!-- Карточка 6 -->
         <Button
@@ -100,7 +105,8 @@
             android:textColor="#000000"
             android:background="@drawable/card_bg"
             android:padding="8dp"
-            android:layout_marginEnd="8dp" />
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtonStyle,HardcodedText" />
 
         <!-- Карточка 7 (выделенная) -->
         <Button
@@ -112,7 +118,8 @@
             android:textSize="12sp"
             android:textColor="#FFFFFF"
             android:background="@drawable/card_bg_selected"
-            android:padding="8dp" />
+            android:padding="8dp"
+            tools:ignore="ButtonStyle,HardcodedText" />
 
     </LinearLayout>
 
