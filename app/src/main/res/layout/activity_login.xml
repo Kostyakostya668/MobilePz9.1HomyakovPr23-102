@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#4A90E2"
+    android:padding="32dp">
+
+    <!-- Поле логина -->
+    <EditText
+        android:id="@+id/etLogin"
+        android:layout_width="600dp"
+        android:layout_height="wrap_content"
+        android:hint="Логин"
+        android:textSize="20sp"
+        android:textColorHint="#888888"
+        android:textColor="#333333"
+        android:background="@drawable/edittext_bg"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"
+        app:drawableStartCompat="@drawable/ic_login"
+        android:drawablePadding="20dp"
+        app:drawableTint="#888888"
+        app:drawableSize="24dp"
+        tools:ignore="UseCompatTextViewDrawableXml" />
+
+    <!-- Поле пароля -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="600dp"
+        android:layout_height="wrap_content"
+        android:hint="Пароль"
+        android:textSize="20sp"
+        android:textColorHint="#888888"
+        android:textColor="#333333"
+        android:background="@drawable/edittext_bg"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"
+        app:drawableStartCompat="@drawable/ic_lock"
+        android:drawablePadding="20dp"
+        app:drawableTint="#888888"
+        app:drawableSize="24dp"
+        android:inputType="textPassword"
+        tools:ignore="UseCompatTextViewDrawableXml" />
+
+    <!-- Кнопка Sign In -->
+    <Button
+        android:id="@+id/btnSignIn"
+        android:layout_width="600dp"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:textSize="18sp"
+        android:textColor="#4A90E2"
+        android:background="@drawable/button_bg"
+        android:padding="16dp" />
+
+</LinearLayout>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Карта -->
+    <com.google.android.gms.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/cardPanel"
+        android:contentDescription="Карта местоположения"
+        tools:ignore="HardcodedText" />
+
+    <!-- Панель карточек внизу -->
+    <LinearLayout
+        android:id="@+id/cardPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="#F5F5F5"
+        android:gravity="center_vertical">
+
+        <!-- Карточка 1 -->
+        <Button
+            android:id="@+id/btnCard1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Расстояние: 200 м\nВремя: 2 минуты"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:background="@drawable/card_bg"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Карточка 2 -->
+        <Button
+            android:id="@+id/btnCard2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Расстояние: 800 м\nВремя: 8 минут"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:background="@drawable/card_bg"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Карточка 3 -->
+        <Button
+            android:id="@+id/btnCard3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Расстояние: 450 м\nВремя: 4 минуты"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:background="@drawable/card_bg"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Карточка 4 -->
+        <Button
+            android:id="@+id/btnCard4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Расстояние: 1 км\nВремя: 10 минут"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:background="@drawable/card_bg"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Карточка 5 -->
+        <Button
+            android:id="@+id/btnCard5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Расстояние: 660 м\nВремя: 7 минут"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:background="@drawable/card_bg"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Карточка 6 -->
+        <Button
+            android:id="@+id/btnCard6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Расстояние: 1,5 км\nВремя: 15 минут"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:background="@drawable/card_bg"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Карточка 7 (выделенная) -->
+        <Button
+            android:id="@+id/btnCard7"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Расстояние: 700м\nВремя: 7 минут"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/card_bg_selected"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>
